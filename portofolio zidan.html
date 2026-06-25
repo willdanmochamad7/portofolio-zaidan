@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Zaidan Nafil Asandi</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-blue-900 text-gray-100 font-sans antialiased">
+
+    <!-- NAVBAR -->
+    <nav class="sticky top-0 z-50 bg-gray-900/90 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-wider text-red-500">ZNA.</a>
+            <div class="space-x-6 text-sm font-medium">
+                <a href="#tentang" class="hover:text-red-500 transition-colors">Tentang</a>
+                <a href="#keahlian" class="hover:text-red-500 transition-colors">Keahlian</a>
+                <a href="#pengalaman" class="hover:text-red-500 transition-colors">Pengalaman</a>
+                <a href="#kontak" class="hover:text-red-500 transition-colors">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="max-w-5xl mx-auto px-4 py-20 flex flex-col md:flex-row items-center justify-between gap-10">
+        <div class="max-w-2xl space-y-4 text-center md:text-left">
+            <span class="text-red-500 font-semibold tracking-wide uppercase text-sm">Welcome to my portfolio</span>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight">
+                Zaidan Nafil Asandi
+            </h1>
+            <p class="text-xl text-gray-400 font-medium">
+                Lulusan MAN 03 BOGOR (IPA)
+            </p>
+            <p class="text-gray-400 leading-relaxed max-w-xl">
+             siap berkontribusi bagi perusahaan dengan semangat belajar yang tinggi serta sikap profesional.
+            </p>
+            <div class="pt-4">
+                <a href="#kontak" class="bg-red-600 hover:bg-red-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg shadow-red-600/20 transition-all duration-300">
+                    Hubungi Saya
+                </a>
+            </div>
+        </div>
+        
+        <!-- FOTO PROFIL (TANPA KEDIP) -->
+        <div class="relative w-64 h-64 flex-shrink-0">
+            <div class="w-full h-full rounded-full border-4 border-red-500 overflow-hidden bg-gray-800">
+                <img src="foto tugas portofolio.jpeg" alt="Zaidan Nafil" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </header>
+
+    <hr class="border-gray-800 max-w-5xl mx-auto">
+
+    <!-- TENTANG & PENDIDIKAN -->
+    <section id="tentang" class="max-w-5xl mx-auto px-4 py-20 grid md:grid-cols-2 gap-12">
+        <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-red-500">Tentang Saya</h2>
+            <p class="text-gray-300 leading-relaxed">
+                Saya adalah lulusan dari MAN 03 BOGOR periode 2021-2024. 
+            </p>
+        </div>
+        <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-red-500">Pendidikan</h2>
+            <div class="bg-gray-800/50 p-5 rounded-xl border border-gray-800 flex justify-between items-start">
+                <div>
+                    <h3 class="font-bold text-lg text-white">MAN 03 BOGOR</h3>
+                    <p class="text-gray-400 text-sm">IPA</p>
+                </div>
+                <span class="text-xs bg-red-500/10 text-red-400 px-3 py-1 rounded-full font-mono">2022 - 2025</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEAHLIAN / KEMAMPUAN -->
+    <section id="keahlian" class="bg-gray-800/30 py-20 border-y border-gray-800">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-2xl font-bold text-center text-red-500 mb-12">Keahlian & Kemampuan</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-800/60 p-6 rounded-2xl border border-gray-700/50 space-y-4">
+                    <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                        <i class="fa-solid fa-network-wired text-red-500"></i> Teknis / Jaringan
+                    </h3>
+                    <ul class="space-y-2 text-gray-300 text-sm">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-500"></i> Instalasi kabel fiber optik & proses splicing</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-500"></i> Instalasi & konfigurasi kabel UTP</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-500"></i> Konfigurasi Wifi dan Mikrotik</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-500"></i> Administrasi & Infrastruktur Jaringan</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-500"></i> Microsoft Word & Administrasi Dokumen</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-800/60 p-6 rounded-2xl border border-gray-700/50 space-y-4">
+                    <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                        <i class="fa-solid fa-user-check text-red-500"></i> Keterampilan Intrapersonal
+                    </h3>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="bg-gray-700 text-gray-200 text-sm px-3 py-1.5 rounded-lg border border-gray-600">Manajemen Waktu</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm px-3 py-1.5 rounded-lg border border-gray-600">Komunikasi Efektif</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm px-3 py-1.5 rounded-lg border border-gray-600">Bekerja Sama</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm px-3 py-1.5 rounded-lg border border-gray-600">Ketelitian Tinggi</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PENGALAMAN -->
+    <section id="pengalaman" class="max-w-5xl mx-auto px-4 py-20">
+        <h2 class="text-2xl font-bold text-red-500 mb-12">Pengalaman Kerja</h2>
+        <div class="relative border-l-2 border-red-500 pl-6 ml-4 space-y-10">
+            <div class="relative">
+                <div class="absolute -left-[31px] top-1.5 bg-red-500 w-4 h-4 rounded-full border-4 border-gray-900"></div>
+                <div class="bg-gray-800/40 p-6 rounded-xl border border-gray-800 space-y-3">
+                    <div class="flex flex-wrap justify-between items-start gap-2">
+                        <div>
+                            <h3 class="text-xl font-bold text-white">-</h3>
+                            <p class="text-red-400 font-medium">-</p>
+                        </div>
+                    </div>
+                    <ul class="list-disc list-inside space-y-1.5 text-gray-300 text-sm">
+                        <li>-</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="bg-gray-950 py-20 border-t border-gray-900">
+        <div class="max-w-5xl mx-auto px-4 text-center space-y-8">
+            <div class="space-y-2">
+                <h2 class="text-2xl font-bold text-red-500">Hubungi Saya</h2>
+                <p class="text-gray-400 max-w-md mx-auto text-sm">
+                    Tertarik untuk bekerja sama atau memiliki pertanyaan? Hubungi saya melalui kontak di bawah ini.
+                </p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-sm">
+                <a href="mailto:naufalridho1976@gmail.com" class="flex items-center gap-2 bg-gray-950 border border-gray-800 hover:border-red-500 px-4 py-3 rounded-xl transition-all">
+                    <i class="fa-solid fa-envelope text-red-500"></i> asandinafilzaidan@gmail.com
+                </a>
+                <a href="https://wa.me/6285147165713" target="_blank" class="flex items-center gap-2 bg-gray-950 border border-gray-800 hover:border-red-500 px-4 py-3 rounded-xl transition-all">
+                    <i class="fa-solid fa-phone text-red-500"></i> 085827286054
+                </a>
+                <div class="flex items-center gap-2 bg-gray-950 border border-gray-800 px-4 py-3 rounded-xl">
+                    <i class="fa-solid fa-location-dot text-red-500"></i> Cipulir, Kebayoran Lama, Jakarta Selatan
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-950 py-6 border-t border-gray-900 text-center text-xs text-gray-500">
+        <p>&copy; 2026 Zaidan Nafil Asandi. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
